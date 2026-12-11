@@ -1,0 +1,34 @@
+{
+  "app_name": "Dhamar PDF Records Extractor",
+  "app_name_ar": "مستخرج سجلات ذمار من PDF",
+  "version": "1.0.0",
+  "target_entity": "ذمار",
+  "search_column": "auto",
+  "match_mode": "contains",
+  "fuzzy_threshold": 80.0,
+  "ocr_enabled": true,
+  "ocr_lang": "ara+eng",
+  "tesseract_path": "",
+  "dpi": 300,
+  "min_ocr_confidence": 70.0,
+  "image_enhancement": {
+    "denoise": true,
+    "deskew": true,
+    "enhance_contrast": true,
+    "binarize": true
+  },
+  "numbering": {
+    "enabled": true,
+    "header_text": "التسلسل الجديد",
+    "column_width": 54.0,
+    "position": "right",
+    "start_from": 1
+  },
+  "export": {
+    "preserve_colors": true,
+    "preserve_page_size": true,
+    "export_csv": false,
+    "open_after_export": true,
+    "default_output_dir": "output"
+  }
+}

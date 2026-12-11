@@ -1,0 +1,16 @@
+PySide6>=6.7.0
+PyMuPDF>=1.24.0
+pdfplumber>=0.11.0
+pypdf>=4.0.0
+opencv-python>=4.9.0
+pytesseract>=0.3.10
+pandas>=2.2.0
+numpy>=1.26.0
+reportlab>=4.1.0
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
+RapidFuzz>=3.6.0
+Pillow>=10.2.0
+pytest>=8.0.0
+pytest-qt>=4.4.0
+pyinstaller>=6.5.0

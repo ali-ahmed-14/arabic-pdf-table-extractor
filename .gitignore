@@ -1,0 +1,42 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.egg-info/
+*.spec
+
+# Runtime generated logs, temp files, and exported outputs
+logs/*
+!logs/.gitkeep
+temp/*
+!temp/.gitkeep
+output/*
+!output/.gitkeep
+tests/fixtures/*
+!tests/fixtures/.gitkeep
+*.log
+
+# Never commit real/sensitive PDFs or exported CSV reports
+*.pdf
+*.csv
+
+# Avoid committing system-proprietary font binaries (app falls back to C:\Windows\Fonts\)
+assets/fonts/*.ttf
+assets/fonts/*.otf
+!assets/fonts/.gitkeep
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
